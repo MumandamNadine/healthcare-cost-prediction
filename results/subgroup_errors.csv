@@ -1,0 +1,5 @@
+attribute,group,records,mae,mean_signed_error
+smoker,no,266,2394.7761,124.8865
+smoker,yes,69,2352.2120,-575.4030
+sex,female,176,2321.4233,-168.8725
+sex,male,159,2457.5004,146.1544
